@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bright Path Academy | Sample by Decodes</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: motivating, organised, parent-friendly
+   IDEA: a school timetable and notice board
+   PICTURE: a stacked notebook and pencil illustration beside a batch timetable card
+   COLOUR and TYPE: school-bus yellow lead, ink blue support, red pen accent; Lexend headings, Source Sans 3 body
+   LAYOUT: hero, courses, batch timetable, enquiry band */
+:root{color-scheme:light;--yellow:#FACC15;--ink:#1E293B;--blue:#1E3A8A;--red:#DC2626;--paper:#FFFFFF;--soft:#FEF9C3;--mute:#475569;--line:#E2E8F0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lexend,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+.wrap{max-width:1140px;margin:0 auto}.band{padding:clamp(48px,6vw,84px) max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:10px;font:700 16px Lexend,sans-serif;text-decoration:none}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.demo{background:#0F1B2D;color:#fff;font:600 14px 'Source Sans 3',sans-serif;text-align:center;padding:10px 16px}.demo a{color:#F5C27A}
+</style>
+</head>
+<body>
+<div class="demo">Sample design by Decodes, not a real coaching centre. <a href="contact.html">Get a website like this →</a></div>
+
+<style>
+.hero{background:var(--yellow)}
+.bar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-bottom:clamp(28px,4vw,48px)}
+.logo{display:flex;align-items:center;gap:10px;font:800 24px Lexend,sans-serif;color:var(--blue)}
+.bar nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}.bar nav a{color:var(--ink);text-decoration:none;font-weight:700;padding:8px 0}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px;align-items:center}
+.hero h1{font-size:clamp(38px,5.5vw,64px);color:var(--blue)}.hero p{font-size:19px;color:#3F3A1A;max-width:520px;margin:18px 0 28px}
+.books{position:relative;aspect-ratio:1.1;max-width:480px;width:100%;margin-left:auto}
+.bk{position:absolute;left:8%;right:14%;height:16%;border-radius:8px;box-shadow:0 10px 18px -10px rgba(0,0,0,.4)}
+.note{position:absolute;right:0;top:4%;width:52%;background:#fff;border-radius:14px;padding:16px;box-shadow:0 18px 36px -16px rgba(30,58,138,.5);transform:rotate(3deg);font-size:14px}
+.note b{display:block;font:700 16px Lexend,sans-serif;color:var(--red);margin-bottom:6px}
+@media(max-width:820px){.hero .grid{grid-template-columns:minmax(0,1fr)}.books{margin:0 auto;max-width:340px}.bar nav{display:none}}
+</style>
+<section class="band hero"><div class="wrap">
+  <div class="bar"><span class="logo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1E3A8A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>Bright Path Academy</span><nav aria-label="Main"><a href="#courses">Courses</a><a href="#batches">Batches</a><a href="#enquire">Enquire</a></nav></div>
+  <div class="grid">
+    <div>
+      <h1>Small batches. Strong basics. Better marks.</h1>
+      <p>Coaching for classes 8 to 12 in Maths and Science, plus JEE and NEET foundation. Weekly tests and regular updates for parents.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" style="background:var(--blue);color:#fff" href="#enquire">Book a free demo class</a><a class="btn" style="background:#fff;color:var(--blue)" href="#batches">See batch timings</a></div>
+    </div>
+    <div class="books" aria-hidden="true">
+      <div class="bk" style="bottom:4%;background:#1E3A8A"></div>
+      <div class="bk" style="bottom:20%;left:12%;right:10%;background:#DC2626"></div>
+      <div class="bk" style="bottom:36%;left:6%;right:18%;background:#0EA5E9"></div>
+      <div class="bk" style="bottom:52%;left:14%;right:12%;background:#fff"></div>
+      <div style="position:absolute;left:4%;bottom:70%;width:62%;height:5%;background:#F97316;border-radius:4px;transform:rotate(-12deg)"></div>
+      <div class="note"><b>New batch starts</b>Class 10 Maths<br>Monday, 5:00 pm</div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:34px}
+.course{border:2px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.course h3{font-size:20px;color:var(--blue)}.course p{margin:0;color:var(--mute)}
+.tag{align-self:flex-start;background:var(--soft);color:#713F12;font-weight:700;font-size:14px;border-radius:999px;padding:3px 12px}
+</style>
+<section class="band" id="courses"><div class="wrap">
+  <h2 style="font-size:clamp(30px,4vw,42px);color:var(--blue)">Courses</h2>
+  <div class="courses" id="courses-list"></div>
+</div></section>
+
+<style>
+.batches{background:#EFF6FF}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;margin-top:28px}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--blue);color:#fff;font:700 15px Lexend,sans-serif}
+td.t{white-space:nowrap}.seats{font-weight:700;color:var(--red)}
+@media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}td{border:0;padding:3px 16px}td::before{content:attr(data-l) ": ";font-weight:700}}
+</style>
+<section class="band batches" id="batches"><div class="wrap">
+  <h2 style="font-size:clamp(30px,4vw,42px);color:var(--blue)">Batch timetable</h2>
+  <table><thead><tr><th>Class</th><th>Subject</th><th>Days</th><th>Time</th><th>Seats left</th></tr></thead><tbody id="tt"></tbody></table>
+</div></section>
+
+<style>
+.enq .wrap{background:var(--blue);color:#fff;border-radius:24px;padding:clamp(28px,4vw,48px);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;text-align:center}
+</style>
+<section class="band enq" id="enquire"><div class="wrap">
+  <div><h2 style="font-size:clamp(28px,3.6vw,38px)">Try a free demo class</h2><p style="margin:8px 0 0;color:#C7D2FE">Call or WhatsApp +91 90000 00000 (sample number). Sector 7, Gandhinagar.</p></div>
+  <span class="btn" style="background:var(--yellow);color:var(--ink)">Enquire on WhatsApp</span>
+</div></section>
+<footer>© Bright Path Academy (sample). Website by <a href="index.html" style="color:var(--blue)">Decodes</a>.</footer>
+
+<script>
+{
+const courses=[['Class 8 to 10','Maths and Science','Concepts, practice sheets and chapter tests aligned with the school syllabus.'],['Class 11 and 12','Physics, Chemistry, Maths, Biology','Board exam preparation with regular doubt-clearing sessions.'],['JEE Foundation','Class 9 to 12','Problem-solving skills and speed for engineering entrance exams.'],['NEET Foundation','Class 9 to 12','Biology, Chemistry and Physics for medical entrance preparation.']];
+document.getElementById('courses-list').innerHTML=courses.map(c=>`<div class="course"><span class="tag">${c[1]}</span><h3>${c[0]}</h3><p>${c[2]}</p></div>`).join('');
+const tt=[['Class 8','Maths','Mon, Wed, Fri','4:00 to 5:00 pm','6'],['Class 9','Science','Tue, Thu, Sat','5:00 to 6:30 pm','4'],['Class 10','Maths','Mon, Wed, Fri','5:00 to 6:30 pm','3'],['Class 11','Physics','Tue, Thu, Sat','6:30 to 8:00 pm','8'],['Class 12','Chemistry','Mon, Wed, Fri','6:30 to 8:00 pm','5']];
+const h=['Class','Subject','Days','Time','Seats left'];
+document.getElementById('tt').innerHTML=tt.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${h[i]}"${i===3?' class="t"':''}${i===4?' class="seats"':''}>${c}</td>`).join('')}</tr>`).join('');
+}
+</script>
+</body>
+</html>
